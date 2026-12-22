@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>Una página para ti, cariño</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=IM+Fell+English:ital@0;1&display=swap');
+:root{--bg:#080808;--paper:#e9e6df;--silver:#bfc0c3;--muted:#9a9691;--line:#55545a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#252329 0%,#101012 35%,var(--bg) 75%);color:var(--paper);font-family:'Cormorant Garamond',serif;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.28'/%3E%3C/svg%3E")}
+main{width:min(920px,92vw);margin:auto;padding:48px 0 70px;text-align:center}
+.kicker{font:12px 'IM Fell English',serif;letter-spacing:.32em;text-transform:uppercase;color:var(--silver)}
+h1{font:clamp(38px,8vw,76px) 'Great Vibes',cursive;font-weight:400;margin:16px 0 8px;color:#f3f0eb;text-shadow:0 0 24px #ffffff20}
+.subtitle{font:italic 18px 'IM Fell English',serif;color:#aaa6a2;margin:0 0 34px}
+.ornament{color:#c9c6c2;letter-spacing:.6em;font-size:18px;margin:20px}
+.intro{max-width:580px;margin:0 auto 34px;color:#c7c2bc;font:italic 19px/1.6 'IM Fell English',serif}
+.notebook-wrap{perspective:1200px;margin:25px auto 22px;width:min(440px,90vw)}
+.notebook{position:relative;width:100%;min-height:280px;border:1px solid #4c4b50;border-radius:5px;background:linear-gradient(135deg,#1a1a1c,#080808 60%,#202024);box-shadow:0 25px 60px #000b, inset 0 0 0 7px #ffffff08,inset 0 0 30px #ffffff08;padding:30px 24px;cursor:pointer;transition:transform .5s,box-shadow .5s;overflow:hidden}
+.notebook:before{content:"";position:absolute;left:25px;top:0;bottom:0;width:1px;background:#aaa8a52c}
+.notebook:after{content:"";position:absolute;inset:13px;border:1px solid #b9b7b21f;pointer-events:none}
+.notebook:hover{transform:translateY(-4px) rotate(-.5deg);box-shadow:0 32px 65px #000d,0 0 25px #ffffff0c}
+.cross{font:48px 'IM Fell English',serif;color:#c8c5c0;line-height:1}
+.cover-title{font:italic 26px 'IM Fell English',serif;letter-spacing:.08em;margin-top:22px;color:#e7e4df}
+.cover-small{font:11px 'IM Fell English',serif;letter-spacing:.28em;color:#969399;margin-top:13px;text-transform:uppercase}
+.rose{font-size:28px;color:#d8d2cf;margin-top:18px;filter:grayscale(1)}
+.tap{font:12px 'IM Fell English',serif;color:#aaa6a2;letter-spacing:.13em;margin-top:24px}
+.letter{display:none;text-align:left;background:linear-gradient(135deg,#e8e4dc,#d6d1c8);color:#252326;border-radius:3px;padding:clamp(22px,5vw,48px);margin:25px auto 0;box-shadow:0 18px 45px #0009;max-width:720px;position:relative}
+.letter:before{content:"";position:absolute;inset:9px;border:1px solid #8b858055;pointer-events:none}
+.letter h2{text-align:center;font:italic 28px 'IM Fell English',serif;margin:0 0 22px}
+.letter p{font:17px/1.72 'Cormorant Garamond',serif;margin:0 0 17px;white-space:pre-line}
+.letter .sign{text-align:right;font:italic 23px 'Great Vibes',cursive;margin-top:22px}
+.letter.open{display:block;animation:appear .7s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.music{margin:35px auto 0;max-width:440px;border-top:1px solid #ffffff25;border-bottom:1px solid #ffffff25;padding:17px 12px}
+.music p{margin:0 0 10px;color:#aaa6a2;font:italic 15px 'IM Fell English',serif}
+.music a{color:#e2ded9;text-decoration:none;border-bottom:1px solid #8f8b8b;padding-bottom:3px}
+.question{margin:58px auto 0;max-width:620px}
+.question .q{font:clamp(27px,5vw,42px) 'IM Fell English',serif;color:#f0ece7;margin:0 0 24px}
+button{font:15px 'IM Fell English',serif;letter-spacing:.08em;color:#111;background:#e6e1da;border:1px solid #f4f0e9;padding:12px 28px;margin:6px;cursor:pointer;transition:.2s}
+button:hover{background:#fff;transform:translateY(-2px)}
+#answer{display:none;font:italic 20px/1.5 'IM Fell English',serif;color:#d8d3cd;margin:22px auto 0}
+footer{margin-top:65px;color:#77737a;font:12px 'IM Fell English',serif;letter-spacing:.15em}
+@media(max-width:520px){main{padding-top:35px}.notebook{min-height:255px}.letter p{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Déjame contarte un secretito</div>
+  <h1>Una página para el amor de mi vida</h1>
+  <p class="subtitle">Escrito con la tinta de mi corazón, para ti.</p>
+  <div class="ornament">✧ ── † ── ✧</div>
+  <p class="intro">No sabía muy bien cómo decirte todo esto, así que decidí dejarlo escrito. Cuando estés lista, abrí la libreta.</p>
+
+  <div class="notebook-wrap">
+    <div class="notebook" id="notebook" role="button" tabindex="0" aria-label="Abrir la libreta">
+      <div class="cross">†</div>
+      <div class="cover-title">Unas palabras para vos</div>
+      <div class="cover-small">A note written for you</div>
+      <div class="rose">✿</div>
+      <div class="tap">— TOCÁ PARA ABRIR —</div>
+    </div>
+  </div>
+
+  <article class="letter" id="letter">
+    <h2>Para vos ♡</h2>
+    <p>No puedo esperar, planeaba esperarme hasta el día de tu cumpleaños y para serte sincero, aún no sé si verás esto hasta ese día, o antes de lo esperado, pero basta de palabrería.</p>
+    <p>No está de más decir que ha pasado muchísimo tiempo, tiempo en el que tal vez no hemos congeniado al hablar, pero sí al sentir, mi corazón vibra como el tuyo, cuando estamos juntos quiere estamparse contra ti, como si fuéramos uno solo, en un mundo donde pocos saben lo que significa el amor, pero yo sé lo que es, lo sé porque lo he visto enteramente reflejado en ti, en cada parte de ti..</p>
+    <p>He sido tuyo incluso cuando no lo creerías, he sido tuyo incluso cuando no existía voz entre tú y yo, porque en todo momento, mi corazón siguió resonando por ti, en tu ausencia y en tu presencia, pertenezco a ti desde antes de conocerte.</p>
+    <p>Muchas veces he sido el idiota más idiota que conociste, pero todo eso se debe a que te amo con locura, debes saber que tu rostro y tu esencia giran alrededor de mi cabeza como una noria, en la que tú y yo estamos sentados besándonos y riéndonos como un par de tontos.</p>
+    <p>Eres preciosa, nunca sobra decirlo, porque eres capaz de imbuir algo inexplicable en la vida de cualquiera, y no me queda más que contemplar la suerte que tengo de dejarme influenciar por tu dulzura, pero también de tu amargura, porque para mí eres perfecta en tus imperfecciones, jamás he dejado de admirarte, eres mi musa, eres la persona con la que quiero convivir todos los días de mi vida, porque en este mundo podrido, eres la paz más compleja que existe, pero que sin duda alguna, me atrevería a descifrar aun estando sordo y ciego.</p>
+    <p>Ahora, he hablado mucho, ¿verdad? Siempre hablo mucho, pero ¿recuerdas hace cuánto nos conocimos? Te he visto crecer, me has visto crecer, ¿no es algo genuinamente sorprendente? He visto cómo te conviertes en alguien fuerte, madura, y muchísimo más inteligente y bella de lo que ya eras, por eso me recuerdas tanto a una mariposa, pero una que nunca deja de volar, y yo soy el fotógrafo que está ahí, viéndote, quizá no tan calladito, pero observándote volar, y me regocijo en lo que te estás convirtiendo, porque debes saber que estoy grandemente orgulloso de ti, mi vida, tus logros siempre serán motivo de fiesta, tenlo muy claro &lt;3</p>
+    <p>Esto sin duda se alargó más de lo que creía, quiero dejarte en claro que quiero construir algo contigo, algo inmenso, precioso, ¿con errores? Sí, siempre habrá, eso tenlo por seguro, pero una vez te prometí no dejar que nada de esto se hundiera, fue el año pasado y ahora me da nostalgia recordarlo, pero ahora vuelvo a prometerte lo mismo, y aunque esto sea una promesa, todo lo que anhelo contigo nace más que de una promesa, eso también debes tenerlo muy claro, así que espero que podamos lograrlo, pero más que esperarlo, tengo la esperanza de que vamos a lograrlo, y quiero poner de mi parte para que así sea, mi princesa. ♡</p>
+    <p>Te amo, mi dulce y preciosa dama, te amo como nunca, pero sin amarte como ayer, porque mañana tendrás nuevamente mi corazón en tus manos, y será un ciclo que nunca terminará, porque nunca dejaré de amarte.</p>
+    <div class="sign">Con cariño ♡</div>
+  </article>
+
+  <section class="music">
+    <p>Una canción para acompañar estas palabras</p>
+    <a href="https://www.youtube.com/results?search_query=Deftones+Change+In+the+House+of+Flies+official" target="_blank" rel="noopener">Deftones — Change (In the House of Flies) ↗</a>
+    <p style="font-size:12px;margin-top:10px">Abrí la canción en YouTube para escucharla.</p>
+  </section>
+
+  <section class="question">
+    <p class="q">Ahora viene el primer paso para hacer todo esto algo completamente real…<br>¿quieres ser mi novia?</p>
+    <button id="yes">Sí ♡</button>
+    <button id="again">Quiero leerlo otra vez</button>
+    <div id="answer">Ahora eres mía, y te cuidaré y sostendré tu mano hasta morir. ♡</div>
+  </section>
+  <footer>HECHO CON MUCHO CARIÑO · †</footer>
+</main>
+<script>
+const notebook=document.getElementById('notebook');
+const letter=document.getElementById('letter');
+function openLetter(){letter.classList.toggle('open'); if(letter.classList.contains('open')) letter.scrollIntoView({behavior:'smooth',block:'start'});}
+notebook.addEventListener('click',openLetter);
+notebook.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter();}});
+document.getElementById('yes').addEventListener('click',()=>{document.getElementById('answer').style.display='block';});
+document.getElementById('again').addEventListener('click',()=>{letter.classList.add('open');letter.scrollIntoView({behavior:'smooth',block:'start'});});
+</script>
+</body>
+</html>
